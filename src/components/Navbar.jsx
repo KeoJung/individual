@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <div className="nav-logo">🌸 HyeJi</div>
+      <div className="nav-logo">👍정연서</div>
       <ul className="nav-links">
         <li>
           <Link href="/">Home</Link>
@@ -19,7 +19,7 @@ export default function Navbar() {
         </li>
         <li>
           <a
-            href="https://github.com/exampleuser"
+            href="https://github.com/KeoJung"
             target="_blank"
             rel="noopener noreferrer"
             className="github-btn"

@@ -4,16 +4,16 @@ export default function Projects() {
       <h2>Projects</h2>
       <ul>
         <li>
-          <strong>AI 해상 장비 이상탐지 시스템</strong> – LSTM 기반 이상탐지
-          모델 개발
+          <strong>동계학술 대회 논문</strong> 산업제어망(ICS/SCADA) 기반 IDS의
+          해상 적용 가능성 검토에 대해서 논문을 짧게 썼습니다.
         </li>
         <li>
-          <strong>금융소비자보호 책무구조도</strong> – 내부통제 개선 및
-          소비자권익 관리
+          <strong>K-조건 해커톤</strong> AI기반 해상 통신 이상흐름 탐지 시스템
+          구축 제안
         </li>
         <li>
-          <strong>데이터 마이닝 분석 보고서</strong> – KAIST MBA Data Mining
-          프로젝트
+          <strong>정보보호정책제안공모전</strong> 디지털 항법장비 사이버보안
+          관리체계 구축 정책에 대해서 나갔습니다.
         </li>
       </ul>
     </div>
