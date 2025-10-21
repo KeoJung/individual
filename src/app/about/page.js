@@ -1,21 +1,41 @@
 export default function About() {
+  const student = {
+    id: "92410897", // 본인 학번으로 변경하세요
+    name: "정연서", // 본인 이름으로 변경하세요
+    major: "정보보호학과", // 본인 전공으로 변경하세요
+    year: "2학년", // 필요 시 변경
+    interests: ["웹 개발", "데이터 분석", "금융 시스템"],
+  };
+
   return (
     <section className="about-section">
-      <h2 className="about-title">About Me</h2>
+      <h2 className="about-title">자기소개</h2>
+
+      <div className="about-profile">
+        <div className="about-info">
+          <p>
+            <strong>학번:</strong> {student.id}
+          </p>
+          <p>
+            <strong>이름:</strong> {student.name}
+          </p>
+          <p>
+            <strong>전공:</strong> {student.major} · {student.year}
+          </p>
+        </div>
+      </div>
+
       <p className="about-text">
-        금융 분야에 깊은 관심을 가지고 있으며, 변화하는 금융환경 속에서 데이터와
-        기술을 활용해 더 나은 의사결정을 내리는 방법을 탐구하고 있습니다. 다양한
-        공모전에 꾸준히 참여하며 문제 해결 능력과 팀워크를 쌓아왔고, 현재는
-        전문성을 강화하기 위해 관련 자격증을 준비 중입니다.
-        <br />
-        <br />
-        새로운 아이디어를 실제로 구현하고, 배움을 행동으로 옮기는 과정에서
-        성장하는 것을 가장 큰 보람으로 느낍니다.
+        안녕하세요! {student.name}입니다. 현재 {student.major}를 전공하고
+        있으며, 학교 생활에서는 실습과 프로젝트를 통해 실무 감각을 기르는 것을
+        목표로 하고 있습니다. 관심 분야는 {student.interests.join(", ")}이며, 팀
+        프로젝트와 코드 리뷰를 통해 빠르게 배우고 성장하는 중입니다.
       </p>
+
       <div className="about-highlight">
         <p>
-          💡 <strong>“지식은 행동으로 완성된다.”</strong>
-          배운 것을 실천하며 성장하는 금융인이 되고 싶습니다.
+          🎓 <strong>포인트</strong> — 새로운 기술을 직접 써보며 배우는 것을
+          좋아합니다. 실습 중심의 과제와 협업에 적극적으로 참여합니다.
         </p>
       </div>
     </section>
